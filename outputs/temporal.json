@@ -1,0 +1,112 @@
+{
+  "scope": "Exploratory out-of-time prediction of model-assigned sentiment labels, not a validated real-world forecast. Baseline predicts the historical class mix; cyclic model adds harmonics and weekend. No statistical superiority claim on these few days.",
+  "results": {
+    "bolha.us": {
+      "reference_zone": "America/Sao_Paulo",
+      "folds": [
+        {
+          "date": "2026-11-30",
+          "n_scored": 64,
+          "weight": 64.0,
+          "no_hour_log_loss": 0.9621371354087365,
+          "cyclic_log_loss": 1.0125449659222379
+        },
+        {
+          "date": "2026-12-01",
+          "n_scored": 59,
+          "weight": 59.0,
+          "no_hour_log_loss": 0.9946990778135313,
+          "cyclic_log_loss": 0.9928082111374353
+        }
+      ],
+      "weighted_log_loss_delta_cyclic_minus_no_hour": 0.02532146356889779
+    },
+    "mastodon.au": {
+      "reference_zone": "Australia/Sydney",
+      "folds": [
+        {
+          "date": "2026-12-01",
+          "n_scored": 107,
+          "weight": 164.0,
+          "no_hour_log_loss": 0.8705931668068667,
+          "cyclic_log_loss": 0.9082957936301559
+        },
+        {
+          "date": "2026-12-02",
+          "n_scored": 99,
+          "weight": 99.0,
+          "no_hour_log_loss": 1.1004660808122688,
+          "cyclic_log_loss": 1.1171374182292142
+        }
+      ],
+      "weighted_log_loss_delta_cyclic_minus_no_hour": 0.02978590571595824
+    },
+    "mastodon.me.uk": {
+      "reference_zone": "Europe/London",
+      "folds": [
+        {
+          "date": "2026-11-30",
+          "n_scored": 107,
+          "weight": 107.0,
+          "no_hour_log_loss": 1.1087305139587558,
+          "cyclic_log_loss": 1.1290233751902337
+        },
+        {
+          "date": "2026-12-01",
+          "n_scored": 113,
+          "weight": 113.0,
+          "no_hour_log_loss": 1.108777465623493,
+          "cyclic_log_loss": 1.090977418074688
+        },
+        {
+          "date": "2026-12-02",
+          "n_scored": 128,
+          "weight": 128.0,
+          "no_hour_log_loss": 1.0940952747878416,
+          "cyclic_log_loss": 1.1059154560383078
+        }
+      ],
+      "weighted_log_loss_delta_cyclic_minus_no_hour": 0.004807224077048396
+    },
+    "mastodon.nz": {
+      "reference_zone": "Pacific/Auckland",
+      "folds": [
+        {
+          "date": "2026-12-01",
+          "n_scored": 70,
+          "weight": 70.0,
+          "no_hour_log_loss": 1.1234739240136424,
+          "cyclic_log_loss": 1.1778263157201414
+        },
+        {
+          "date": "2026-12-02",
+          "n_scored": 101,
+          "weight": 101.0,
+          "no_hour_log_loss": 1.0723867004922716,
+          "cyclic_log_loss": 1.1311361024141018
+        }
+      ],
+      "weighted_log_loss_delta_cyclic_minus_no_hour": 0.05694945621964782
+    },
+    "sfba.social": {
+      "reference_zone": "America/Los_Angeles",
+      "folds": [
+        {
+          "date": "2026-11-30",
+          "n_scored": 329,
+          "weight": 346.0,
+          "no_hour_log_loss": 1.0634231003202446,
+          "cyclic_log_loss": 1.0734289774215948
+        },
+        {
+          "date": "2026-12-01",
+          "n_scored": 391,
+          "weight": 451.0,
+          "no_hour_log_loss": 1.048549113572563,
+          "cyclic_log_loss": 1.0543613089055266
+        }
+      ],
+      "weighted_log_loss_delta_cyclic_minus_no_hour": 0.007632789927520366
+    }
+  }
+}

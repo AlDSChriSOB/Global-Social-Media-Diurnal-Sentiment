@@ -1,0 +1,76 @@
+{
+  "mastodon.africa": [
+    "Africa-associated community",
+    "",
+    [
+      "en",
+      "fr",
+      "pt",
+      "ar"
+    ]
+  ],
+  "bolha.us": [
+    "Brazil-associated community",
+    "America/Sao_Paulo",
+    [
+      "pt"
+    ]
+  ],
+  "mastodon.nz": [
+    "Aotearoa New Zealand community",
+    "Pacific/Auckland",
+    [
+      "en"
+    ]
+  ],
+  "mastodon.au": [
+    "Australia-associated community",
+    "Australia/Sydney",
+    [
+      "en"
+    ]
+  ],
+  "mstdn.jp": [
+    "Japan-associated community",
+    "Asia/Tokyo",
+    [
+      "ja"
+    ]
+  ],
+  "piaille.fr": [
+    "Francophone community",
+    "Europe/Paris",
+    [
+      "fr"
+    ]
+  ],
+  "mastodon.me.uk": [
+    "United Kingdom-associated community",
+    "Europe/London",
+    [
+      "en"
+    ]
+  ],
+  "mstdn.ca": [
+    "Canada-associated community",
+    "America/Toronto",
+    [
+      "en",
+      "fr"
+    ]
+  ],
+  "sfba.social": [
+    "San Francisco Bay Area community",
+    "America/Los_Angeles",
+    [
+      "en"
+    ]
+  ],
+  "mastodon.uy": [
+    "Uruguay-associated community",
+    "America/Montevideo",
+    [
+      "es"
+    ]
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "source": "TweetEval sentiment English test set; possible development overlap; not current Mastodon validation",
+  "xlmt": {
+    "n": 12284,
+    "accuracy": 0.6737219146857701,
+    "macro_f1": 0.6755854688219264,
+    "confusion": [
+      [
+        3433,
+        414,
+        125
+      ],
+      [
+        1962,
+        3101,
+        874
+      ],
+      [
+        146,
+        487,
+        1742
+      ]
+    ]
+  },
+  "vader": {
+    "n": 12284,
+    "accuracy": 0.5300390752197981,
+    "macro_f1": 0.5288205878171011,
+    "confusion": [
+      [
+        2222,
+        724,
+        1026
+      ],
+      [
+        1283,
+        2594,
+        2060
+      ],
+      [
+        156,
+        524,
+        1695
+      ]
+    ]
+  }
+}

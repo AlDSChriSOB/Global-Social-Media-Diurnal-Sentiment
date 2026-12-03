@@ -1,0 +1,152 @@
+{
+  "dataset": "TweetEval English sentiment; pretraining/fine-tuning overlap cannot be ruled out for frozen XLM-T",
+  "split_sizes": {
+    "train": 45585,
+    "val": 2000,
+    "test": 12280
+  },
+  "exact_duplicates_removed": {
+    "train": 30,
+    "val": 0,
+    "test": 4
+  },
+  "temperatures": [
+    0.7946752461996929,
+    1.2766953140564568
+  ],
+  "xlmt_late_fusion_weight": 0.55,
+  "metrics": {
+    "xlmt": {
+      "n": 12280,
+      "accuracy": 0.6745114006514658,
+      "macro_f1": 0.6762705740065366,
+      "log_loss": 0.7381971055594092,
+      "brier": 0.452735878705401,
+      "confusion": [
+        [
+          3437,
+          409,
+          125
+        ],
+        [
+          1958,
+          3106,
+          870
+        ],
+        [
+          142,
+          493,
+          1740
+        ]
+      ]
+    },
+    "sparse_word_char": {
+      "n": 12280,
+      "accuracy": 0.6110749185667752,
+      "macro_f1": 0.5989019498095325,
+      "log_loss": 0.8405743538272591,
+      "brier": 0.5085566774108241,
+      "confusion": [
+        [
+          1894,
+          1766,
+          311
+        ],
+        [
+          859,
+          4054,
+          1021
+        ],
+        [
+          91,
+          728,
+          1556
+        ]
+      ]
+    },
+    "hybrid_late_fusion": {
+      "n": 12280,
+      "accuracy": 0.6921824104234527,
+      "macro_f1": 0.6934949266447094,
+      "log_loss": 0.6920960400668767,
+      "brier": 0.41753537171195604,
+      "confusion": [
+        [
+          3220,
+          631,
+          120
+        ],
+        [
+          1601,
+          3558,
+          775
+        ],
+        [
+          111,
+          542,
+          1722
+        ]
+      ]
+    },
+    "hybrid_nonlinear_stack": {
+      "n": 12280,
+      "accuracy": 0.6913680781758957,
+      "macro_f1": 0.6889461090983114,
+      "log_loss": 0.7510667879309507,
+      "brier": 0.4355662119972284,
+      "confusion": [
+        [
+          2549,
+          1299,
+          123
+        ],
+        [
+          942,
+          4238,
+          754
+        ],
+        [
+          53,
+          619,
+          1703
+        ]
+      ]
+    },
+    "stack_no_vader": {
+      "n": 12280,
+      "accuracy": 0.6932410423452768,
+      "macro_f1": 0.6910172853203248,
+      "log_loss": 0.7402983878000187,
+      "brier": 0.4317226935049068,
+      "confusion": [
+        [
+          2550,
+          1311,
+          110
+        ],
+        [
+          938,
+          4262,
+          734
+        ],
+        [
+          58,
+          616,
+          1701
+        ]
+      ]
+    }
+  },
+  "paired_macro_f1_delta_vs_xlmt_ci95": {
+    "hybrid_late_fusion": [
+      0.011385674926912821,
+      0.022792708715436157
+    ],
+    "hybrid_nonlinear_stack": [
+      0.0059181735103270355,
+      0.01947374158777195
+    ]
+  },
+  "selection_note": "Both hybrids are reported with a fixed held-out test; validation is reused for fitting the stack. No model is promoted to primary Mastodon inference without target-platform validation.",
+  "english_pilot_n": 2163
+}

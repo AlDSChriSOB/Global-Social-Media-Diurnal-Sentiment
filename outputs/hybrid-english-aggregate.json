@@ -1,0 +1,383 @@
+{
+  "scope": "Unlabelled agreement on contemporary English posts, not accuracy. Complete reference-clock dates only.",
+  "rows": [
+    {
+      "community": "mastodon.au",
+      "reference_zone": "Australia/Sydney",
+      "band_start": 8,
+      "n_scored": 179,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.17803,
+          0.69343,
+          0.12854
+        ],
+        "stack": [
+          0.09444,
+          0.76616,
+          0.13939
+        ],
+        "fusion": [
+          0.17803,
+          0.69369,
+          0.12828
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.89394,
+        "fusion": 0.9553
+      }
+    },
+    {
+      "community": "mastodon.au",
+      "reference_zone": "Australia/Sydney",
+      "band_start": 12,
+      "n_scored": 104,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.38462,
+          0.42308,
+          0.19231
+        ],
+        "stack": [
+          0.22115,
+          0.59615,
+          0.18269
+        ],
+        "fusion": [
+          0.38462,
+          0.42308,
+          0.19231
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.74038,
+        "fusion": 0.85577
+      }
+    },
+    {
+      "community": "mastodon.au",
+      "reference_zone": "Australia/Sydney",
+      "band_start": 16,
+      "n_scored": 98,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.28571,
+          0.47959,
+          0.23469
+        ],
+        "stack": [
+          0.23469,
+          0.52041,
+          0.2449
+        ],
+        "fusion": [
+          0.2551,
+          0.46939,
+          0.27551
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.81633,
+        "fusion": 0.86735
+      }
+    },
+    {
+      "community": "mastodon.au",
+      "reference_zone": "Australia/Sydney",
+      "band_start": 20,
+      "n_scored": 110,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.16875,
+          0.58356,
+          0.24769
+        ],
+        "stack": [
+          0.08383,
+          0.72945,
+          0.18672
+        ],
+        "fusion": [
+          0.15923,
+          0.67556,
+          0.16522
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.82417,
+        "fusion": 0.85411
+      }
+    },
+    {
+      "community": "mastodon.me.uk",
+      "reference_zone": "Europe/London",
+      "band_start": 4,
+      "n_scored": 52,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.51923,
+          0.23077,
+          0.25
+        ],
+        "stack": [
+          0.30769,
+          0.40385,
+          0.28846
+        ],
+        "fusion": [
+          0.48077,
+          0.25,
+          0.26923
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.76923,
+        "fusion": 0.90385
+      }
+    },
+    {
+      "community": "mastodon.me.uk",
+      "reference_zone": "Europe/London",
+      "band_start": 8,
+      "n_scored": 179,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.35754,
+          0.35196,
+          0.2905
+        ],
+        "stack": [
+          0.22905,
+          0.48045,
+          0.2905
+        ],
+        "fusion": [
+          0.35754,
+          0.32402,
+          0.31844
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.74302,
+        "fusion": 0.88268
+      }
+    },
+    {
+      "community": "mastodon.me.uk",
+      "reference_zone": "Europe/London",
+      "band_start": 12,
+      "n_scored": 151,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.36424,
+          0.3245,
+          0.31126
+        ],
+        "stack": [
+          0.17881,
+          0.45033,
+          0.37086
+        ],
+        "fusion": [
+          0.31788,
+          0.36424,
+          0.31788
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.74172,
+        "fusion": 0.8543
+      }
+    },
+    {
+      "community": "mastodon.me.uk",
+      "reference_zone": "Europe/London",
+      "band_start": 16,
+      "n_scored": 156,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.37821,
+          0.28846,
+          0.33333
+        ],
+        "stack": [
+          0.28846,
+          0.38462,
+          0.32692
+        ],
+        "fusion": [
+          0.36538,
+          0.29487,
+          0.33974
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.82051,
+        "fusion": 0.90385
+      }
+    },
+    {
+      "community": "mastodon.me.uk",
+      "reference_zone": "Europe/London",
+      "band_start": 20,
+      "n_scored": 122,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.31967,
+          0.31148,
+          0.36885
+        ],
+        "stack": [
+          0.17213,
+          0.43443,
+          0.39344
+        ],
+        "fusion": [
+          0.31148,
+          0.30328,
+          0.38525
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.77049,
+        "fusion": 0.88525
+      }
+    },
+    {
+      "community": "mastodon.nz",
+      "reference_zone": "Pacific/Auckland",
+      "band_start": 4,
+      "n_scored": 39,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.46154,
+          0.25641,
+          0.28205
+        ],
+        "stack": [
+          0.23077,
+          0.48718,
+          0.28205
+        ],
+        "fusion": [
+          0.46154,
+          0.30769,
+          0.23077
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.66667,
+        "fusion": 0.74359
+      }
+    },
+    {
+      "community": "mastodon.nz",
+      "reference_zone": "Pacific/Auckland",
+      "band_start": 8,
+      "n_scored": 118,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.40678,
+          0.31356,
+          0.27966
+        ],
+        "stack": [
+          0.26271,
+          0.4322,
+          0.30508
+        ],
+        "fusion": [
+          0.35593,
+          0.30508,
+          0.33898
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.78814,
+        "fusion": 0.86441
+      }
+    },
+    {
+      "community": "mastodon.nz",
+      "reference_zone": "Pacific/Auckland",
+      "band_start": 12,
+      "n_scored": 188,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.405,
+          0.36123,
+          0.23377
+        ],
+        "stack": [
+          0.25613,
+          0.52068,
+          0.22318
+        ],
+        "fusion": [
+          0.35185,
+          0.39875,
+          0.2494
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.75565,
+        "fusion": 0.87783
+      }
+    },
+    {
+      "community": "mastodon.nz",
+      "reference_zone": "Pacific/Auckland",
+      "band_start": 16,
+      "n_scored": 197,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.29275,
+          0.50441,
+          0.20284
+        ],
+        "stack": [
+          0.19423,
+          0.59692,
+          0.20885
+        ],
+        "fusion": [
+          0.31237,
+          0.48158,
+          0.20605
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.79255,
+        "fusion": 0.85222
+      }
+    },
+    {
+      "community": "mastodon.nz",
+      "reference_zone": "Pacific/Auckland",
+      "band_start": 20,
+      "n_scored": 113,
+      "negative_neutral_positive": {
+        "xlmt": [
+          0.36283,
+          0.37168,
+          0.26549
+        ],
+        "stack": [
+          0.16814,
+          0.53982,
+          0.29204
+        ],
+        "fusion": [
+          0.28319,
+          0.42478,
+          0.29204
+        ]
+      },
+      "agreement_with_xlmt": {
+        "stack": 0.70796,
+        "fusion": 0.79646
+      }
+    }
+  ]
+}
